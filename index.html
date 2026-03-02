@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For My Love, Iqu ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600&family=Playfair+Display:ital,wght@0,700;1,700&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+</head>
+
+<body>
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader-content">
+            <div class="heart-loader">❤️</div>
+            <p>Loading Our Magic...</p>
+        </div>
+    </div>
+
+    <!-- Background Canvas for Floating Hearts -->
+    <canvas id="heartCanvas"></canvas>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="content">
+                <h1 class="glow-text">For My Love, Iqu ❤️</h1>
+                <p class="subheading">You make my world brighter every single day.</p>
+                <a href="#gallery" class="scroll-btn">See Our Memories</a>
+            </div>
+        </section>
+
+        <!-- Our Journey Timeline Section -->
+        <section id="journey" class="journey-section">
+            <div class="container">
+                <h2 class="section-title fade-in">Our Beautiful Journey</h2>
+                <div class="timeline">
+                    <div class="timeline-item left fade-in">
+                        <div class="timeline-content glass-card">
+                            <h3>The Beginning</h3>
+                            <p>The day you walked into my life and changed everything forever.</p>
+                            <span class="date">Day One</span>
+                        </div>
+                    </div>
+                    <div class="timeline-item right fade-in">
+                        <div class="timeline-content glass-card">
+                            <h3>Growing Together</h3>
+                            <p>Learning your favorite things, your dreams, and your beautiful soul.</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item left fade-in">
+                        <div class="timeline-content glass-card">
+                            <h3>Our Best Friend</h3>
+                            <p>Realizing that you are not just my love, but my absolute best friend.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Memory Gallery Section -->
+        <section id="gallery" class="gallery-section">
+            <div class="container">
+                <h2 class="section-title">Our Beautiful Moments</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item fade-in">
+                        <img src="assets/images/IMG_5383.JPG" alt="Memory 1">
+                        <div class="caption">Our First Smile</div>
+                    </div>
+                    <div class="gallery-item fade-in">
+                        <img src="assets/images/IMG_5384.JPG" alt="Memory 2">
+                        <div class="caption">Our Special Day</div>
+                    </div>
+                    <div class="gallery-item fade-in">
+                        <img src="assets/images/IMG_5385.JPG" alt="Memory 3">
+                        <div class="caption">My Favorite Person</div>
+                    </div>
+                    <div class="gallery-item fade-in">
+                        <img src="assets/images/IMG_5386.JPG" alt="Memory 4">
+                        <div class="caption">Forever Moments</div>
+                    </div>
+                    <div class="gallery-item fade-in">
+                        <img src="assets/images/IMG_5387.JPG" alt="Memory 5">
+                        <div class="caption">My Happiness</div>
+                    </div>
+                    <div class="gallery-item fade-in">
+                        <img src="assets/images/IMG_5388.JPG" alt="Memory 6">
+                        <div class="caption">My Everything</div>
+                    </div>
+                    <div class="gallery-item fade-in">
+                        <img src="assets/images/IMG_5389.JPG" alt="Memory 7">
+                        <div class="caption">Beautiful Together</div>
+                    </div>
+                    <div class="gallery-item fade-in">
+                        <img src="assets/images/IMG_5390.JPG" alt="Memory 8">
+                        <div class="caption">Always Beside You</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Love Letter Section -->
+        <section id="letter" class="letter-section">
+            <div class="glass-card fade-in">
+                <p class="letter-text">
+                    Iqu, from the moment you came into my life, everything changed. You are my happiness, my peace, my
+                    best friend. Every day with you feels magical. I can’t imagine a single future without you in it.
+                </p>
+            </div>
+        </section>
+
+        <!-- Countdown Timer Section -->
+        <section id="countdown" class="countdown-section">
+            <h2 class="section-title">Counting Every Second With You ❤️</h2>
+            <div class="timer-container glass-card">
+                <div class="timer-unit">
+                    <span id="days" class="number">00</span>
+                    <span class="label">Days</span>
+                </div>
+                <div class="timer-unit">
+                    <span id="hours" class="number">00</span>
+                    <span class="label">Hours</span>
+                </div>
+                <div class="timer-unit">
+                    <span id="minutes" class="number">00</span>
+                    <span class="label">Minutes</span>
+                </div>
+                <div class="timer-unit">
+                    <span id="seconds" class="number">00</span>
+                    <span class="label">Seconds</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Final Proposal Section -->
+        <section id="proposal" class="proposal-section">
+            <div class="proposal-container fade-in">
+                <h2 class="proposal-title glow-text">Iqu… Will You Marry Me? 💍❤️</h2>
+                <div class="button-group">
+                    <button id="yesBtn" class="premium-btn primary">YES ❤️</button>
+                    <button id="noBtn" class="premium-btn secondary">NO 💔</button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Success Overlay -->
+    <div id="successOverlay" class="success-overlay hidden">
+        <div class="success-content">
+            <h1 class="glow-text large">YAYYY! I LOVE YOU FOREVER ❤️</h1>
+            <div class="heart-explosion"></div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
